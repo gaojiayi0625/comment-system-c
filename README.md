@@ -14,8 +14,7 @@
 │   └── comments.txt          # 示例 / 持久化数据
 ├── docs/
 │   ├── run_demo.txt          # --demo 模式运行实录
-│   ├── run_interactive.txt   # 交互式菜单功能演示实录
-│   └── demo.html             # 可选可视化演示页（纯前端，不参与编译）
+│   └── run_interactive.txt   # 交互式菜单功能演示实录
 ├── .vscode/                  # VSCode 编译与调试配置
 ├── Makefile                  # 一键编译 / 运行 / 测试
 └── README.md
