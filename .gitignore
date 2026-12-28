@@ -1,0 +1,6 @@
+comment-system/comment_system
+comment-system/comment_system.exe
+tests/test_comment_system
+tests/test_comment_system.exe
+*.o
+.vscode/*.log
