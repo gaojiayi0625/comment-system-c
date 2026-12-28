@@ -4,3 +4,4 @@ tests/test_comment_system
 tests/test_comment_system.exe
 *.o
 .vscode/*.log
+core
